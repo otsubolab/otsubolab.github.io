@@ -37,7 +37,6 @@ My recent work focuses on transportation and service systems, including traffic 
   .profile + .clearfix { display: flow-root; }
 }
 </style>
-</div>
 
 <style>
 @media (min-width: 768px) { .profile { margin-top: -5.5rem; } }
