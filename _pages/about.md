@@ -32,12 +32,8 @@ My recent work focuses on transportation and service systems, including traffic 
 
 <style>
 @media (min-width: 768px) {
-  .profile { float: left; margin-top: -5.5rem; margin-right: 2rem; }
+  .profile.float-left { margin-top: -5.5rem; margin-right: 2rem; }
   .post-header { margin-left: calc(30% + 2rem); }
   .profile + .clearfix { display: flow-root; }
 }
-</style>
-
-<style>
-@media (min-width: 768px) { .profile { margin-top: -5.5rem; } }
 </style>
