@@ -7,7 +7,7 @@ nav: true
 nav_order: 2
 ---
 
-<h2 class="pub-type">Refereed</h2>
+<h2 class="pub-type">refereed</h2>
 
 <div class="publications">
 
@@ -15,7 +15,7 @@ nav_order: 2
 
 </div>
 
-<h2 class="pub-type">Non-Refereed</h2>
+<h2 class="pub-type">non-refereed</h2>
 
 <div class="publications">
 
