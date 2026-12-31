@@ -40,7 +40,7 @@ nav_order: 3
 
 <div class="cv-row">
   <div class="cv-date">Aug 2008</div>
-  <div><b>Ph.D. in Economics</b><span>University of Arizona</span></div>
+  <div><b>Ph.D. in Economics</b><span>University of Arizona</span><span>Dissertation advisor: Amnon Rapoport</span></div>
 </div>
 <div class="cv-row">
   <div class="cv-date">Dec 2003</div>
