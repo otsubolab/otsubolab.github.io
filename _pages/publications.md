@@ -12,3 +12,7 @@ nav_order: 2
 {% bibliography %}
 
 </div>
+
+<style>
+@media (max-width: 575px) { .publications .abbr figure { max-width: 130px; } }
+</style>
