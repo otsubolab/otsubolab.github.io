@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.chuo-u.ac.jp/academics/faculties/globalmanagement/'>Faculty of Global Management, Chuo University</a>. Address. Contacts. Motto. Etc.
+subtitle: Faculty of Global Management, Chuo University
 
 profile:
   align: right
