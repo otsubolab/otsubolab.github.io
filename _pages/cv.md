@@ -9,7 +9,7 @@ nav_order: 3
 
 <div class="cv">
 
-<h2>Employment</h2>
+<h2>employment</h2>
 
 <div class="cv-row">
   <div class="cv-date">Apr 2026 – Present</div>
@@ -36,7 +36,7 @@ nav_order: 3
   <div><b>Postdoctoral Research Associate</b><span>Strategic Interaction Group, Max Planck Institute of Economics</span></div>
 </div>
 
-<h2>Education</h2>
+<h2>education</h2>
 
 <div class="cv-row">
   <div class="cv-date">Aug 2008</div>
@@ -51,11 +51,11 @@ nav_order: 3
   <div><b>B.S. in Mathematics</b><span>University of Arizona</span></div>
 </div>
 
-<h2>Research Interests</h2>
+<h2>research interests</h2>
 
 <p>Experimental economics, game theory, behavioral economics</p>
 
-<h2>Grants</h2>
+<h2>grants</h2>
 
 <div class="cv-row">
   <div class="cv-date">Apr 2020 – Mar 2025</div>
