@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /cv/
-title: CV
-description: Curriculum Vitae
+title: curriculum vitae
+description: 
 nav: true
 nav_order: 3
 ---
