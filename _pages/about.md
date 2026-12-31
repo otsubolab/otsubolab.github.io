@@ -27,3 +27,7 @@ My research uses game theory and laboratory experiments to study strategic behav
 <div class="social" style="text-align: left;">
 <div class="contact-icons" style="font-size: 2rem;">{% social_links %}</div>
 </div>
+
+<style>
+@media (min-width: 768px) { .profile { margin-top: -5.5rem; } }
+</style>
